@@ -1,0 +1,22 @@
+.container{
+    height: 500px;
+    width: 1000px;
+    border: 2px solid black;
+    display: flex;
+    /* flex-direction: column; */
+    /* flex-direction: row; */
+    /* flex-direction: column-reverse; */
+
+
+
+    align-items: center;
+    justify-content: center;
+}
+.item{
+    height: 100px;
+    width: 100px;
+    background-color: lightblue;
+    margin: 10px;
+    /* flex-wrap: wrap; */
+     
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .slider{
+            height: 200px;
+            width: 300px;
+            position: relative;
+            border: 2px solid black;
+           
+            overflow: hidden;
+        } 
+        .slides{
+             display: flex;
+             height: 100%;
+             width: 1200px;
+             animation:slide 12s infinite;
+        }
+       .slides img{
+            
+            height: 200px;
+            width: 300px;
+            flex-shrink: 0;
+        }
+        @keyframes  slid {
+            0%{transform: translateX(0);}
+             20%{transform: translateX(0);}
+
+              25%{transform: translateX(-300px);}
+               45%{transform: translateX(-300px);}
+
+                50%{transform: translateX(-600px);}
+                 70%{transform: translateX(-600px);}
+
+                  75%{transform: translateX(-900px);}
+                   95%{transform: translateX(-900px);}
+             
+                    100%{transform: translateX(0);}
+        }
+
+    </style>
+</head>
+<body>
+    <div class="slider" > 
+        <div class="slides"> 
+
+    <img src="ashok chakra.png"   >
+     <img src="flage2.png"  >
+      <img src="m.jpg"  >
+      <img src="—Pngtree—3d waving flag of india_20699600.png"  >
+
+</div>
+        </div>
+</body>
+</html>

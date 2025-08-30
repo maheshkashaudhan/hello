@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            
+        }
+        nav{
+            height: 70px;
+            width: 100%;
+            background-color: black;
+            line-height: 70px;
+
+        }
+        ul{
+            list-style-type: none;
+            
+            
+        }
+        ul li{
+            float:left;
+            
+            
+        }
+
+        ul li a{
+            color:white;
+            text-decoration: none;
+            font-size: 20px;
+             
+            position: relative;
+            margin-left: 190px;
+            
+        }
+
+        ul li a ::after{
+            contain:'';
+            position:absolute;
+            left:0;
+            right: 0;
+            bottom: -1;
+            width: 100px;
+            height: 2px;
+            background-color: yellow;
+            transition:1s;
+        }
+        ul li a:hover{
+            background-color: teal;
+        }
+        ul li a:hover::after{
+            width:50px;
+        }
+        
+       /* ul li a:hover{
+            background-color:blue;
+             
+             display: block;
+            border:2px solid pink;
+             
+            
+        } */
+         
+
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="">HOME</a></li>
+            <li><a href="">ABOUT</a></li>
+            <li><a href="">SERVICES</a></li>
+            <li><a href="">GALLERY</a></li>
+            <li><a href="">CONTACT US</a></li>    
+
+        </ul>
+    </nav>
+</body>
+</html>

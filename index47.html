@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> signup-form
+
+    </title>
+    <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: forte;
+            }
+            body{
+                background: linear-gradient(135deg,#74ebd5,#9face6);
+                height: 100vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .container{
+                animation: slideUp 1s ease-in-out forwards;
+                
+            }
+            .signup-form{
+                background-color: #fff;
+                padding: 2.5rem;
+                border-radius: 15px;
+                box-shadow:0 10px 25px rgba(0,0,0,0.1) ;
+                width: 350px;
+                text-align: center;
+
+            }
+            .signup-form h2{
+                margin-bottom: 20px;
+                color: #333;
+            }
+            .signup-form input{
+                width: 100%;
+                padding: 12px 15px;
+                margin: 10px 0;
+                border: 1px solid #ccc;
+                border-radius: 8px;
+                transition: all 0.3s ease;
+            }
+            .signup-form button{
+                width: 100%;
+                padding: 12px;
+                background-color: #ccc;
+                color: white;
+                border-radius: 8px;
+                cursor: pointer;
+                margin-top: 10px;
+                transition: background 0.3s ease;
+
+            }
+            .login-link{
+                margin-top: 15px;
+                font-size: 0.9em;
+            }
+            .login-link a{
+                color: red;
+                text-decoration: none;
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form class="signup-form">
+            <h2>Sign Up</h2>
+            <input type="text" placeholder="Full Name" required>
+            <input type=" email" placeholder="Email address" required>
+            <input type=" password" placeholder="password" required>
+            <button type="submit">Create Account</button>
+            <p class="login-link">Already have an account ?<a href="#">Log in</a></p>
+        </form>
+    </div>
+</body>
+</html>

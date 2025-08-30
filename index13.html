@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <STYLE>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        ul{
+            list-style: none;
+        
+        }
+        ul li{
+            height: 50px;
+            width:300px;
+            background-color: yellow;
+            float: left;
+            text-align: center;
+
+        }
+        ul li a{
+            text-decoration: none;
+            line-height: 50px;
+            font-size: 20px;
+            font-weight: bold;
+            
+            
+        }
+        ul li a:hover{
+            background-color: red;
+            color:white;
+            display: block;
+            border:2px solid pink;
+            border-radius: 50px;
+        
+        }
+        ul ul{
+            display: none;
+        }
+        ul li:hover>ul{
+            display: block;
+
+        }
+
+        ul ul ul{
+            margin-left: 120px;
+        }
+    </STYLE>
+</head>
+<body>
+    <ul>
+        <li><a href="">HOME</a></li>
+        <li><a href="">ABOUT</a></li>
+        <li><a href="">GALLERY</a>
+
+        <ul>
+            <li><a href="">IMAGE GALLERY</a></li>
+            <li><a href="">VIDEO GALLERY</video></a>
+        <ul>
+                <li><a href="">MOVIE</a></li>
+                <li><a href="">SONG</a></li>
+        </ul>
+            
+            </li>
+        </ul>
+        </li>
+         <li><a href="">CONTACT US</a></li>
+        <li><a href="">SERVICES</a></li>
+    </ul>
+</body>
+</html>

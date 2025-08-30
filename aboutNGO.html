@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us | Udaan Foundation</title>
+  <meta name="description" content="About Udaan Foundation — mission, vision, impact, team, and ways to get involved." />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --brand:#198754; /* Bootstrap success */
+      --brand-2:#0d6efd; /* primary */
+    }
+    body{ scroll-behavior:smooth; }
+
+    /* Hero */
+    .hero{
+      position: relative;
+      background: linear-gradient( rgba(13,110,253,.65), rgba(25,135,84,.65) ), url('https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+      color:#fff;
+      min-height: 70vh;
+      display:flex; align-items:center;
+    }
+    .hero .badge{ backdrop-filter: blur(3px); }
+
+    /* Section helpers */
+    .section-title span{ color:var(--brand); }
+    .icon-circle{
+      width:3.2rem; height:3.2rem; border-radius:50%;
+      display:grid; place-items:center; background:rgba(25,135,84,.1); color:var(--brand);
+    }
+    .stat{
+      border-radius: 1rem; background: #fff; box-shadow: 0 10px 25px rgba(0,0,0,.06);
+    }
+    .logo-strip img{ filter: grayscale(100%); opacity:.75; transition:.2s; }
+    .logo-strip img:hover{ filter:none; opacity:1; }
+
+    /* Footer */
+    footer a{ text-decoration:none; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#"><i class="bi bi-heart-fill text-success me-1"></i>NGO Foundation</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample" aria-controls="navbarsExample" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarsExample">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#impact">Impact</a></li>
+          <li class="nav-item"><a class="nav-link" href="#programs">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-success btn-sm px-3" href="#get-involved">Donate</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container py-5">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <span class="badge text-bg-light text-dark mb-3"><i class="bi bi-people me-1"></i> Non-Profit • Education • Health • Livelihood</span>
+          <h1 class="display-5 fw-bold">Together we build an <span class="text-warning">empowered</span> and <span class="text-warning">aware</span> society.</h1>
+          <p class="lead mt-3">Udaan Foundation is an Indian NGO dedicated to quality education, better livelihoods, and community health, so every child and family can soar.</p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#get-involved" class="btn btn-light text-primary fw-semibold"><i class="bi bi-heart me-1"></i>Get Involved</a>
+            <a href="#about" class="btn btn-outline-light">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="py-5 bg-light">
+    <div class="container">
+      <div class="row mb-4">
+        <div class="col-lg-8">
+          <h2 class="section-title fw-bold">About <span>Udaan</span></h2>
+          <p class="text-secondary">Founded in 2015, we partner with communities, schools, and local governments to create lasting change. We focus on learning outcomes, employability skills, and preventive healthcare.</p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <div class="icon-circle mb-3"><i class="bi bi-bullseye"></i></div>
+              <h5 class="card-title">Mission</h5>
+              <p class="card-text">To enable children and youth from underserved communities to access quality education and pathways to dignified livelihoods.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <div class="icon-circle mb-3"><i class="bi bi-eye"></i></div>
+              <h5 class="card-title">Vision</h5>
+              <p class="card-text">An empowered, aware, and self-reliant citizenry where every child can learn, thrive, and lead change.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <div class="icon-circle mb-3"><i class="bi bi-stars"></i></div>
+              <h5 class="card-title">Values</h5>
+              <ul class="mb-0">
+                <li>Equity & Inclusion</li>
+                <li>Transparency</li>
+                <li>Community First</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact -->
+  <section id="impact" class="py-5">
+    <div class="container">
+      <div class="row text-center mb-4">
+        <h2 class="fw-bold">Our Impact</h2>
+        <p class="text-secondary">Real change measured in lives touched.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-6 col-lg-3">
+          <div class="p-4 stat text-center">
+            <div class="display-5 fw-bold" data-counter="8500">0</div>
+            <div class="text-secondary">Children Reached</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="p-4 stat text-center">
+            <div class="display-5 fw-bold" data-counter="120">0</div>
+            <div class="text-secondary">Schools Partnered</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="p-4 stat text-center">
+            <div class="display-5 fw-bold" data-counter="3000">0</div>
+            <div class="text-secondary">Youth Trained</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="p-4 stat text-center">
+            <div class="display-5 fw-bold" data-counter="25">0</div>
+            <div class="text-secondary">Districts</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section id="programs" class="py-5 bg-light">
+    <div class="container">
+      <div class="row mb-4">
+        <div class="col-lg-8">
+          <h2 class="fw-bold">What We Do</h2>
+          <p class="text-secondary">We design high-impact, scalable programs with local ownership.</p>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Classroom program" loading="lazy">
+            <div class="card-body">
+              <h5 class="card-title">Education & Learning</h5>
+              <p class="card-text">Remedial learning, teacher support, and digital classrooms to improve foundational literacy & numeracy.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1560264280-88b68371db39?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Skill training" loading="lazy">
+            <div class="card-body">
+              <h5 class="card-title">Skilling & Livelihoods</h5>
+              <p class="card-text">Career counselling, vocational training, and micro-entrepreneurship for youth and women.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1518314916381-77a37c2a49ae?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Health camp" loading="lazy">
+            <div class="card-body">
+              <h5 class="card-title">Health & Nutrition</h5>
+              <p class="card-text">Community health awareness, anaemia reduction, and access to government schemes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section id="team" class="py-5">
+    <div class="container">
+      <div class="row text-center mb-4">
+        <h2 class="fw-bold">Meet the Team</h2>
+        <p class="text-secondary">Professionals and community leaders united by purpose.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-6 col-lg-3">
+          <div class="card border-0 shadow-sm h-100 text-center">
+            <img src="https://via.placeholder.com/600x600.png?text=Priya+Singh" class="card-img-top" alt="Priya Singh">
+            <div class="card-body">
+              <h6 class="mb-0">Priya Singh</h6>
+              <small class="text-secondary">Founder & CEO</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="card border-0 shadow-sm h-100 text-center">
+            <img src="https://via.placeholder.com/600x600.png?text=Arjun+Mehta" class="card-img-top" alt="Arjun Mehta">
+            <div class="card-body">
+              <h6 class="mb-0">Arjun Mehta</h6>
+              <small class="text-secondary">Program Director</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="card border-0 shadow-sm h-100 text-center">
+            <img src="https://via.placeholder.com/600x600.png?text=Farah+Ali" class="card-img-top" alt="Farah Ali">
+            <div class="card-body">
+              <h6 class="mb-0">Farah Ali</h6>
+              <small class="text-secondary">Health Lead</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="card border-0 shadow-sm h-100 text-center">
+            <img src="https://via.placeholder.com/600x600.png?text=Ravi+Kumar" class="card-img-top" alt="Ravi Kumar">
+            <div class="card-body">
+              <h6 class="mb-0">Ravi Kumar</h6>
+              <small class="text-secondary">Finance & Ops</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How We Work -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="row mb-4">
+        <div class="col-lg-8">
+          <h2 class="fw-bold">How We Work</h2>
+          <p class="text-secondary">Community-led design, data-driven delivery, and strong governance.</p>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="d-flex gap-3">
+            <div class="icon-circle"><i class="bi bi-geo-alt"></i></div>
+            <div>
+              <h6>Local Partnerships</h6>
+              <p class="mb-0 text-secondary">We co-create with schools, panchayats, and SHGs for sustainability.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="d-flex gap-3">
+            <div class="icon-circle"><i class="bi bi-bar-chart"></i></div>
+            <div>
+              <h6>Data & Outcomes</h6>
+              <p class="mb-0 text-secondary">Clear KPIs, baseline/endline assessments, and transparency.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="d-flex gap-3">
+            <div class="icon-circle"><i class="bi bi-shield-check"></i></div>
+            <div>
+              <h6>Good Governance</h6>
+              <p class="mb-0 text-secondary">Compliant with FCRA/CSR norms and independent audits.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row text-center mb-3">
+        <h2 class="fw-bold">Our Partners</h2>
+        <p class="text-secondary">We collaborate with schools, corporates, and civil society.</p>
+      </div>
+      <div class="row logo-strip text-center g-3 align-items-center">
+        <div class="col-6 col-md-3"><img alt="Partner 1" class="img-fluid" src="https://via.placeholder.com/220x80.png?text=Partner+1"></div>
+        <div class="col-6 col-md-3"><img alt="Partner 2" class="img-fluid" src="https://via.placeholder.com/220x80.png?text=Partner+2"></div>
+        <div class="col-6 col-md-3"><img alt="Partner 3" class="img-fluid" src="https://via.placeholder.com/220x80.png?text=Partner+3"></div>
+        <div class="col-6 col-md-3"><img alt="Partner 4" class="img-fluid" src="https://via.placeholder.com/220x80.png?text=Partner+4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Get Involved CTA -->
+  <section id="get-involved" class="py-5 bg-success text-white">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <h2 class="fw-bold">Join hands with us</h2>
+          <p class="mb-0">Volunteer, donate, or partner to help us scale impact across India.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a href="#contact" class="btn btn-light me-2"><i class="bi bi-person-plus"></i> Volunteer</a>
+          <a href="#contact" class="btn btn-outline-light"><i class="bi bi-currency-rupee"></i> Donate</a>
+          <a href="donateNGOform.html" class="btn btn-outline-light"><i class="bi bi-currency-rupee"></i> Donate form</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <div class="row mb-4">
+        <div class="col-lg-8">
+          <h2 class="fw-bold">Contact Us</h2>
+          <p class="text-secondary">We'd love to hear from you. Fill out the form and our team will get back shortly.</p>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <form class="row g-3">
+            <div class="col-md-6">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Your name" required>
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+            </div>
+            <div class="col-12">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" class="form-control" rows="4" placeholder="How can we help?" required></textarea>
+            </div>
+            <div class="col-12">
+              <button class="btn btn-success" type="submit"><i class="bi bi-send"></i> Send Message</button>
+            </div>
+            <p class="small text-secondary mb-0">By submitting, you agree to our data policy.</p>
+          </form>
+        </div>
+        <div class="col-lg-5 ms-auto">
+          <div class="p-4 bg-light rounded-4 h-100">
+            <h6 class="fw-bold mb-3">Reach Us</h6>
+            <p class="mb-2"><i class="bi bi-geo-alt me-2"></i> A-123, Civil Lines, Prayagraj, UP 211001</p>
+            <p class="mb-2"><i class="bi bi-telephone me-2"></i> +91 98765 43210</p>
+            <p class="mb-0"><i class="bi bi-envelope me-2"></i> hello@udaan.org</p>
+            <hr>
+            <h6 class="fw-bold">Follow</h6>
+            <div class="d-flex gap-2">
+              <a class="btn btn-outline-secondary btn-sm" href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+              <a class="btn btn-outline-secondary btn-sm" href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a class="btn btn-outline-secondary btn-sm" href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a class="btn btn-outline-secondary btn-sm" href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 bg-dark text-white-50">
+    <div class="container d-flex flex-column flex-lg-row justify-content-between align-items-center gap-2">
+      <div>
+        <span class="text-white">© <span id="year"></span> Udaan Foundation</span> — Registered NGO • 12A • 80G
+      </div>
+      <div class="d-flex gap-3">
+        <a class="link-light" href="#about">About</a>
+        <a class="link-light" href="#programs">Programs</a>
+        <a class="link-light" href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script>
+    // year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // simple counter animation for impact section
+    const counters = document.querySelectorAll('[data-counter]');
+    const ease = t => 1 - Math.pow(1 - t, 3);
+    const runCounter = el => {
+      const target = +el.getAttribute('data-counter');
+      const duration = 1200; // ms
+      const start = performance.now();
+      const step = now => {
+        const p = Math.min((now - start) / duration, 1);
+        el.textContent = Math.floor(ease(p) * target).toLocaleString('en-IN');
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          runCounter(entry.target.querySelector('[data-counter]'));
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('#impact .stat').forEach(box => obs.observe(box));
+  </script>
+</body>
+</html>

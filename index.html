@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .list {
+             
+            /* float:left; */
+             list-style-type:none;
+             counter-reset: step;
+             /* margin: 30px; */
+             
+        }
+        .list li::before{
+            counter-increment: step;
+            content:"🔥" counter(step);
+
+        }
+        
+    </style>
+</head>
+<body>
+    <!-- <ol start="51" ;>     "list-style-type: lower-alpha" = upper,lower,roman,decimal,none  = line-height: 80%;  = type="A"  = start="51"
+        <li>html</li>
+         <li>css
+            <ul>
+                <li>flexbox</li>
+                <li>grid</li>
+                <li>positioning</li>
+            </ul>
+         </li>
+          <li>java</li>
+           <li>python</li>
+    </ol> 
+    <ul  type="A" start=" 5">       list-style-type:none;= square,disc,none 
+        <li>tea</li>
+        <li>coffee</li>
+        <li>green tea</li>
+
+    </ul>
+
+    <video controls height="200px">
+        <source src="video.mp4" type="video/mp4">
+     </video>
+     <br>
+    <audio controls >
+        <source src="video.mp3" type="audio/mp3">
+     </audio> -->
+
+
+     <!-- <ol  reversed>        
+        <li>tea</li>
+        <li>coffee</li>
+        <li>green tea</li>
+
+    </ol> -->
+         
+
+    <ol  class="list">        
+        <li>tea</li>
+        <li>coffee</li>
+        <li>green tea</li>
+         
+
+    </ol>
+</body>
+</html>

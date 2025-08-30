@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+            body
+            {
+                margin: 0;
+                padding: 0;
+                font-family: forte;
+                background-color: #f4f4f4;
+            }
+            nav{
+                background-color: #333;
+                padding: 10px 0;
+                width: 100%;
+            }
+            .menu{
+                background-color: #333;
+                list-style-type: none;
+                 display: flex;
+                 justify-content: center;
+                margin: 0;
+                padding: 0;
+            }
+            .menu li{
+                margin: 0 20px;
+                margin-bottom: 10px;
+            }
+            .menu a{
+                color:white;
+                text-decoration: none;
+                font-size: 25px;
+                padding: 8px 12px;
+                transition: background-color 0.3s,color 0.3s;
+            }
+            .menu a:hover{
+                background-color: #575757;
+                border-radius: 4px;
+            }
+            @media(max-width:600px){
+                .menu{
+                    flex-direction: column;
+                    align-items: center;
+                }
+                .menu li{
+                    margin: 10px 0;
+                }
+            }
+    </style>
+</head>
+<body>
+     <nav></nav>
+    <ul class="menu">
+        
+        <li><a href="">Home</a></li>
+         <li><a href="">About</a></li>
+          <li><a href="">Contact</a></li>
+           <li><a href="">Services</a></li>
+          
+    </ul>
+      </nav>
+    
+</body>
+</html> 

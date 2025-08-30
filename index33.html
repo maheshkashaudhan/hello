@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .mydiv{
+            height: 200px;
+            width: 200px;
+            background-color: black;
+            position: relative;
+            animation-name:box;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes box{
+            0%{top:0px;}
+            50%{top:80px;}
+             80%{top:80px;
+                left: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="mydiv"></div>
+</body>
+</html>
